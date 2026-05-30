@@ -1,0 +1,41 @@
+# Secretos — NUNCA commitear
+.env
+.env.local
+.env.*.local
+*.env
+credentials.json
+credentials_*.json
+*-credentials.json
+service-account*.json
+oauth_client.json
+*_token.json
+*.token
+*.key
+*.pem
+
+# Datos locales y estado del bot
+data/
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# IDEs / editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
